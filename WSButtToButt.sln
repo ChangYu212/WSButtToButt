@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WSButtToButt", "WSButtToButt\WSButtToButt.csproj", "{4E4AE7CE-C3F1-4A64-9BA0-96FD63B9A584}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommonLibrary", "CommonLibrary\CommonLibrary.csproj", "{7474A265-5178-4B7D-B79F-DC3EB8D3A468}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E4AE7CE-C3F1-4A64-9BA0-96FD63B9A584}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E4AE7CE-C3F1-4A64-9BA0-96FD63B9A584}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E4AE7CE-C3F1-4A64-9BA0-96FD63B9A584}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E4AE7CE-C3F1-4A64-9BA0-96FD63B9A584}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7474A265-5178-4B7D-B79F-DC3EB8D3A468}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7474A265-5178-4B7D-B79F-DC3EB8D3A468}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7474A265-5178-4B7D-B79F-DC3EB8D3A468}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7474A265-5178-4B7D-B79F-DC3EB8D3A468}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
